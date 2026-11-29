@@ -12,9 +12,9 @@ Dataset: https://doi.org/10.20350/digitalCSIC/22661
 ## Workflow
 
 1. `GCM_ranking_mean_FR.R` (R): evaluation of four CMIP6 GCMs against Meteo-France station observations (2015-2023) and GCM ranking (Section 2.2, Tables 1-2, Figure 2).
-2. CHELSA pre-processing (R, to be added): extraction, mosaicking, clipping to France (5 km buffer) and reprojection to Lambert-93 (EPSG:2154).
-3. Anomaly computation (R, to be added): monthly anomalies relative to 1981-2010 (absolute differences, in degrees C or mm, for all variables).
-4. Interpolation benchmark (R, to be added): comparison of six interpolation methods on 11 benchmark tiles (Table 3).
+2. CHELSA pre-processing (R, available from the authors upon request): extraction, mosaicking, clipping to France (5 km buffer) and reprojection to Lambert-93 (EPSG:2154).
+3. Anomaly computation (R, available from the authors upon request): monthly anomalies relative to 1981-2010 (absolute differences, in degrees C or mm, for all variables).
+4. Interpolation benchmark (R, available from the authors upon request): comparison of six interpolation methods on 11 benchmark tiles (Table 3).
 5. `Downscaling_tiles_gaussian.R` (R): Gaussian kernel interpolation of the anomalies onto a 50 m grid, by tile.
 6. `mosaicking_climatology.py` (Python): mosaicking of the tiles and addition of the anomalies to the DIGITALIS 1981-2010 baseline.
 
